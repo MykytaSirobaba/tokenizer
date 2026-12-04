@@ -1,0 +1,21 @@
+Hello, world! On Dec 5, 2026 at 00:59:59 UTC, we're stress-testing a custom tokenizer's vocabulary, normalization, and UTF-8 handling.
+
+Contractions, hyphenation, and tricky punctuation:
+I'm, you're, they've, wouldn't've, rock-'n'-roll, state-of-the-art, re-enter, co-operate, self-driving, O'Reilly, James' book.
+"Wait—what?!" she exclaimed... "Are you 100% sure it costs $1,234.56 (or £980.00 / €1,150.75)?"
+
+Code snippets, identifiers, and structured data:
+def tokenize_text(input_str: str, max_len: int = 512) -> list[int]:
+    # Handle snake_case, camelCase, PascalCase, and SCREAMING_SNAKE_CASE
+    payload = {"user_id": 9001, "status": "OK", "ratio": 0.9995, "tags": ["ai", "ml-ops"]}
+    return [ord(c) for c in input_str[:max_len]]
+
+Numbers, scientific notation, and edge-case symbols:
+Values: 0, 1, 42, 1000, 1_000_000, -3.1415926535, 6.022e23, 1e-9, 0xFF, 0b101010.
+Math & symbols: α + β = γ; ∑(x_i) / n; 25°C / 77°F; © 2026 Acme Corp.™ — All Rights Reserved®.
+
+URLs, emails, paths, and Unicode/Emoji:
+Endpoint: https://sub.domain.org:8080/path/to/resource?query=hello%20world&lang=en-US#top
+File path: /usr/local/bin/python3.12 or C:\Users\Admin\Documents\data_v2.json
+Email: first.last+tag@company.co.uk | Emojis: 🤖🧠⚡✨🇺🇸👩‍🚀 (including skin tones 👍🏽 and flags).
+    Leading spaces and	tabs	between	words.
