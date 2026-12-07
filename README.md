@@ -6,14 +6,21 @@
 
 ## Як запустити
 
-Файли `count_tokens.py` і `pairs.json` мають лежати в одній папці.
+Код скрипта: [`src/tokenizer/count_tokens.py`](src/tokenizer/count_tokens.py), дані: [`src/resources/pairs.json`](src/resources/pairs.json). Запускати з кореня репозиторію:
 
 ```
-pip install tiktoken
-python count_tokens.py
+uv sync
+uv run python src/tokenizer/count_tokens.py
 ```
 
-Скрипт читає `pairs.json` (4 пари текстів: `name`, `ua`, `en`) і для кожної пари та кожного токенізатора друкує: токени UA, токени EN і відношення UA/EN.
+Без uv:
+
+```
+pip install tiktoken transformers
+python src/tokenizer/count_tokens.py
+```
+
+Скрипт читає `src/resources/pairs.json` (4 пари текстів: `name`, `ua`, `en`) і для кожної пари та кожного токенізатора друкує: токени UA, токени EN і відношення UA/EN.
 
 ## Дані
 
